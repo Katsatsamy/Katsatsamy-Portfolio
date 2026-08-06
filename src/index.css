@@ -20,6 +20,7 @@
   --display: 'Space Grotesk', 'Segoe UI', sans-serif;
   --mono: 'DM Mono', 'SFMono-Regular', Consolas, monospace;
   font-family: var(--sans);
+  font-size: 19px;
   color: var(--copy);
   background: var(--paper);
   font-synthesis: none;
