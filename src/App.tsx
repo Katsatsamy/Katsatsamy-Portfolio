@@ -586,7 +586,7 @@ function App() {
       <header className="site-header">
         <a className="brand" href="#accueil" aria-label={language === 'fr' ? 'Retour à l’accueil' : 'Back to home'}>
           <span className="brand-mark">VE</span>
-          <span className="brand-text">Veloniaina<br />Emilien</span>
+          <span className="brand-text">Veloniaina Emilien<br /><em>(Katsatsamy)</em></span>
         </a>
 
         <nav className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label={language === 'fr' ? 'Navigation principale' : 'Main navigation'}>
