@@ -302,10 +302,10 @@
   margin: 0;
   color: var(--paper);
   font-family: var(--display);
-  font-size: clamp(3.7rem, 7.1vw, 7.6rem);
+  font-size: clamp(2.8rem, 5.4vw, 5.6rem);
   font-weight: 500;
-  letter-spacing: -0.085em;
-  line-height: 0.91;
+  letter-spacing: -0.08em;
+  line-height: 0.94;
 }
 
 .hero-copy h1 span {
@@ -1260,7 +1260,7 @@
   .main-nav { margin-right: 10px; }
   .main-nav a { padding-inline: 9px; font-size: 9px; }
   .hero-section { grid-template-columns: minmax(0, 1fr) minmax(340px, .75fr); padding-right: max(24px, calc((100vw - 1024px) / 2 + 24px)); padding-left: max(24px, calc((100vw - 1024px) / 2 + 24px)); }
-  .hero-copy h1 { font-size: clamp(3.4rem, 7.5vw, 6.5rem); }
+  .hero-copy h1 { font-size: clamp(2.65rem, 6.3vw, 4.8rem); }
   .hero-visual { min-height: 470px; }
   .code-card { width: min(100%, 390px); }
   .project-card-featured { grid-column: span 6; }
@@ -1291,7 +1291,7 @@
   .hero-copy { min-height: 630px; }
   .availability { margin-bottom: 25px; font-size: 8px; }
   .hero-eyebrow { font-size: 9px; }
-  .hero-copy h1 { font-size: clamp(3.35rem, 15.5vw, 6.2rem); line-height: .9; }
+  .hero-copy h1 { font-size: clamp(2.5rem, 11.5vw, 4.6rem); line-height: .92; }
   .hero-intro { margin-top: 25px; font-size: 14px; line-height: 1.65; }
   .hero-actions { align-items: stretch; flex-direction: column; max-width: 280px; margin-top: 28px; }
   .button { width: 100%; }
