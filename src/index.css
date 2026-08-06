@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --ink: #101412;
+  --ink-soft: #1b211d;
+  --paper: #f2f1e9;
+  --paper-deep: #e5e7dd;
+  --copy: #18201b;
+  --muted: #747d75;
+  --muted-light: #a7afa7;
+  --line: rgba(24, 32, 27, 0.16);
+  --line-light: rgba(242, 241, 233, 0.16);
+  --lime: #c9ff5c;
+  --lime-soft: #e7ffb0;
+  --blue: #8da2ff;
+  --orange: #ffb56b;
+  --pink: #ff7a90;
+  --mint: #73e6c2;
+  --sans: 'Manrope', 'Segoe UI', sans-serif;
+  --display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --mono: 'DM Mono', 'SFMono-Regular', Consolas, monospace;
+  font-family: var(--sans);
+  color: var(--copy);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--paper);
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  color: var(--ink);
+  background: var(--lime);
+}
+
+#root {
+  min-height: 100svh;
+}
