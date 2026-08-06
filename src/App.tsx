@@ -88,7 +88,7 @@ const englishTranslations: Record<string, string> = {
   'Disponible pour de nouvelles opportunités': 'Available for new opportunities',
   'Je transforme des besoins concrets en applications robustes, utiles et bien pensées — de l’API jusqu’à l’interface.': 'I turn concrete needs into robust, useful and thoughtfully designed applications — from API to interface.',
   'Explorer mes projets': 'Explore my work',
-  'Télécharger mon CV': 'Download my résumé',
+  'Télécharger mon CV': 'Download my CV',
   'prêt à construire': 'ready to build',
   'Informatique en cours': 'Computer Science in progress',
   'Technologies pratiquées': 'Technologies used',
