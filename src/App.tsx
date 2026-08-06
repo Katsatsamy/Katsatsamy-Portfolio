@@ -498,7 +498,7 @@ function ProjectCard({ project, language }: { project: Project; language: Langua
 function App() {
   const [language, setLanguage] = useState<Language>(() => {
     const savedLanguage = window.localStorage.getItem('portfolio-language')
-    return savedLanguage === 'en' ? 'en' : 'fr'
+    return savedLanguage === 'fr' ? 'fr' : 'en'
   })
   const [activeFilter, setActiveFilter] = useState<ProjectCategory>('Tous')
   const [menuOpen, setMenuOpen] = useState(false)
