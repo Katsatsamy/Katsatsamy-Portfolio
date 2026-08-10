@@ -155,17 +155,17 @@
   display: none;
 }
 
-body.menu-open::after {
-  content: '';
-  position: fixed;
-  z-index: 149;
-  inset: 0;
-  background-color: var(--ink);
+body.menu-open .site-shell main {
+  position: relative;
+  pointer-events: none;
 }
 
-body.menu-open .site-shell main {
-  visibility: hidden;
-  pointer-events: none;
+body.menu-open .site-shell main::before {
+  content: '';
+  position: absolute;
+  z-index: 90;
+  inset: 0;
+  background-color: var(--ink);
 }
 
 .language-switcher {
