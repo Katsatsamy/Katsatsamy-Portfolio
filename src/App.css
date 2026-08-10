@@ -1277,8 +1277,8 @@
   .desktop-language-switcher { display: none; }
   .menu-toggle { display: grid; place-items: center; width: 40px; height: 40px; color: var(--paper); border: 1px solid rgba(242,241,233,.2); border-radius: 50%; background: transparent; }
   .menu-toggle svg { width: 18px; }
-  .main-nav { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: stretch; gap: 5px; margin: 0; padding: 24px; color: var(--paper); background: var(--ink); background-image: radial-gradient(circle at 18% 12%, rgba(201,255,92,.18), transparent 38%), radial-gradient(circle at 82% 88%, rgba(141,162,255,.12), transparent 42%); opacity: 0; pointer-events: none; transform: translateX(100%); transition: opacity 250ms ease, transform 350ms cubic-bezier(.22,1,.36,1); }
-  .main-nav::before { content: ''; position: absolute; inset: 0; background: rgba(16, 20, 18, 0.94); pointer-events: none; }
+  .main-nav { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: stretch; gap: 5px; margin: 0; padding: 24px; color: var(--paper); background-color: var(--ink); opacity: 0; pointer-events: none; transform: translateX(100%); transition: opacity 250ms ease, transform 350ms cubic-bezier(.22,1,.36,1); }
+  .main-nav::before { content: ''; position: absolute; inset: 0; background-color: var(--ink); background-image: radial-gradient(circle at 18% 12%, rgba(201,255,92,.18), transparent 38%), radial-gradient(circle at 82% 88%, rgba(141,162,255,.12), transparent 42%); pointer-events: none; z-index: 0; }
   .main-nav.is-open { opacity: 1; pointer-events: auto; transform: translateX(0); }
   .mobile-nav-heading { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; color: var(--muted-light); font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
   .mobile-language-switcher { position: relative; z-index: 2; display: inline-flex; align-self: flex-start; margin-bottom: 26px; }
