@@ -163,7 +163,7 @@ body.menu-open::after {
   background-color: var(--ink);
 }
 
-body.menu-open .site-shell > *:not(.scroll-progress):not(.pointer-glow):not(.site-header) {
+body.menu-open .site-shell main {
   visibility: hidden;
   pointer-events: none;
 }
