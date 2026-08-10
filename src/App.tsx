@@ -24,6 +24,7 @@ type ProjectVisualType = 'editor' | 'election' | 'hotel' | 'ticket' | 'restauran
 type Language = 'fr' | 'en'
 
 const englishTranslations: Record<string, string> = {
+  'Accueil': 'Home',
   'Projets': 'Projects',
   'Profil': 'Profile',
   'Parcours': 'Journey',
@@ -193,6 +194,7 @@ type Project = {
 }
 
 const navItems = [
+  { label: 'Accueil', href: '#accueil' },
   { label: 'Projets', href: '#projets' },
   { label: 'Expertise', href: '#expertise' },
   { label: 'Profil', href: '#profil' },
