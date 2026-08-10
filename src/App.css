@@ -258,6 +258,18 @@
   max-width: 760px;
 }
 
+body.menu-open .hero-copy {
+  position: fixed;
+  z-index: 90;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: none;
+  padding: 24px;
+  background-color: var(--ink);
+}
+
 .availability {
   display: inline-flex;
   align-items: center;
@@ -1277,8 +1289,8 @@
   .desktop-language-switcher { display: none; }
   .menu-toggle { display: grid; place-items: center; width: 40px; height: 40px; color: var(--paper); border: 1px solid rgba(242,241,233,.2); border-radius: 50%; background: transparent; }
   .menu-toggle svg { width: 18px; }
-  .main-nav { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: stretch; gap: 5px; margin: 0; padding: 24px; color: var(--paper); background-color: #0a0d0b; opacity: 0; pointer-events: none; transform: translateX(100%); transition: opacity 250ms ease, transform 350ms cubic-bezier(.22,1,.36,1); }
-  .main-nav::before { content: ''; position: absolute; inset: 0; background-color: #0a0d0b; pointer-events: none; z-index: 0; }
+  .main-nav { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: stretch; gap: 5px; margin: 0; padding: 24px; color: var(--paper); background-color: var(--ink); opacity: 0; pointer-events: none; transform: translateX(100%); transition: opacity 250ms ease, transform 350ms cubic-bezier(.22,1,.36,1); z-index: 150; }
+  .main-nav::before { content: ''; position: absolute; inset: 0; background-color: var(--ink); pointer-events: none; z-index: 0; }
   .main-nav.is-open { opacity: 1; pointer-events: auto; transform: translateX(0); }
   .mobile-nav-heading { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; color: var(--muted-light); font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
   .mobile-language-switcher { position: relative; z-index: 2; display: inline-flex; align-self: flex-start; margin-bottom: 26px; }
@@ -1290,6 +1302,7 @@
   .main-nav > a.active::after { display: none; }
   .hero-section { display: block; min-height: auto; padding: 145px 22px 30px; }
   .hero-copy { min-height: 630px; }
+  body.menu-open .hero-copy { min-height: 100vh; padding-top: 95px; }
   .availability { margin-bottom: 25px; font-size: 8px; }
   .hero-eyebrow { font-size: 9px; }
   .hero-copy h1 { font-size: clamp(2.5rem, 11.5vw, 4.6rem); line-height: .92; }
